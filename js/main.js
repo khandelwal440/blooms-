@@ -323,7 +323,7 @@ function bindGlobal() {
 const NEWSLETTER = {
   discount: "10%",        // shown in the popup
   code: "BLOOMS10",       // coupon shown after signing up — create the same code in your store
-  delayMs: 4000,          // opens this long after every page load / reload
+  delayMs: 4000,          // opens this long after the website is opened or reloaded
 };
 
 function renderNewsletterPopup() {
@@ -414,8 +414,14 @@ function renderNewsletterPopup() {
     });
   });
 
-  // Auto-open on every page load / reload.
-  setTimeout(open, NEWSLETTER.delayMs);
+  // Auto-open when the website is opened (new visit, typed URL, outside link) or reloaded —
+  // but not when moving between pages inside the site (menu links, back/forward).
+  const nav = performance.getEntriesByType("navigation")[0];
+  const navType = nav ? nav.type : "navigate";
+  let fromOwnSite = false;
+  try { fromOwnSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch {}
+  const siteOpened = navType === "reload" || (navType === "navigate" && !fromOwnSite);
+  if (siteOpened) setTimeout(open, NEWSLETTER.delayMs);
 }
 
 /* ---------- Reveal on scroll ---------- */
