@@ -1,4 +1,4 @@
-// Tiny static server for local preview: node serve.js  ->  http://localhost:5500
+// Tiny static server for the BLOOMS site: node blooms-serve.js  ->  http://localhost:5500
 const http = require("http"), fs = require("fs"), path = require("path");
 const root = __dirname, port = process.env.PORT || 5500;
 const types = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml", ".mp4": "video/mp4" };

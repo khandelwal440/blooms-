@@ -1,4 +1,5 @@
-﻿# This folder also holds unrelated projects; only the BLOOMS site is tracked.
+﻿# This folder also holds unrelated projects; only the BLOOMS site is tracked here.
+# (kaafizyada-site/ is its own repo -> github.com/khandelwal440/KZ)
 /*
 !/.gitignore
 !/index.html
@@ -6,7 +7,7 @@
 !/product.html
 !/about.html
 !/contact.html
-!/serve.js
+!/blooms-serve.js
 !/README.md
 !/css/
 !/js/

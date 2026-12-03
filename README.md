@@ -4,7 +4,7 @@ Static site (HTML + CSS + vanilla JS). No build step.
 
 ## Run locally
 ```
-node serve.js
+node blooms-serve.js
 ```
 Then open http://localhost:5500 (or just double-click `index.html`).
 
