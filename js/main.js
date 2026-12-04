@@ -8,7 +8,7 @@ const COLLECTIONS = [
   { id: "resin", name: "Resin Art", tag: "Preserve moments in art.", img: "col-resin-art.webp",
     about: "Photos, names, dates and dried flowers sealed forever in crystal-clear resin and finished by hand.",
     details: ["Hand-poured premium epoxy resin", "Your photos, names & dates added", "Real dried flowers, gold flakes & pearls", "Handmade to order — each piece is one of a kind"] },
-  { id: "varmala", name: "Varmala Preservation", tag: "Your wedding flowers, kept forever.", img: "col-varmala.webp",
+  { id: "varmala", name: "Varmala Preservation", tag: "Your wedding flowers, kept forever.", img: "col-varmala-cover.webp",
     about: "Send us your varmala, wedding card and photos — we dry the flowers and set them in resin with your names and wedding date.",
     details: ["Your real varmala flowers, dried & preserved", "Wedding photos, names & date added", "Wooden or resin frame finish", "Handmade to order — each piece is one of a kind"] },
   { id: "chenille", name: "Chenille", tag: "Bunches of handmade happiness.", img: "col-chenille.webp",
