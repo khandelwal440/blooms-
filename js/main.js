@@ -39,11 +39,6 @@ const PRODUCTS = [
     details: ["Size: 12 inches", "Premium handmade resin finish", "Customised with your favourite photographs", "Personalised names, dates and messages", "Elegant gold foil detailing", "Beautiful butterfly embellishments", "A unique keepsake for anniversaries and special occasions"],
     options: { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wooden stand", add: 150 }, { name: "Plastic stand", add: 200 }, { name: "Metal stand", add: 250 }] } },
   { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
-  { id: "mini-pooja-plate-diya", name: "4-Inch Handmade Resin Pooja Plate with Diya Holders", price: 0, col: "resin", img: "p-pooja-plate-4in.jpg", draft: true, // hidden until photo + price arrive
-    desc: "Add a touch of elegance and devotion to your festive rituals with this beautifully handcrafted 4-inch resin pooja plate. Featuring a soothing pastel blue finish, a graceful golden Lord Ganesha design, and exquisite gold leaf embellishments with pearl and stone detailing, this mini pooja plate is a perfect blend of tradition and luxury. The two elegant golden diya holders make it ideal for daily prayers, festive celebrations, and spiritual gifting.",
-    details: ["Size: 4 inches", "Premium handmade resin finish", "Two golden diya holders", "Elegant Ganesha design", "Pearl, stone and golden leaf embellishments", "Perfect for pooja, festive décor and gifting"] },
-  { id: "resin-pooja-thali", name: "Resin Pooja Thali", price: 1499, col: "resin", img: "p-pooja-thali.jpg", gallery: ["p-pooja-thali-2.jpg"] },
-  { id: "ganesha-resin-platter", name: "Ganesha Resin Platter", price: 1799, col: "resin", img: "p-ganesh-platter.jpg" },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"] },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
   // Chenille
