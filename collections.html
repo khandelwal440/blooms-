@@ -26,9 +26,9 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top:0">
+    <section class="section" style="padding-top:0" id="shopSection" hidden>
       <div class="container">
-        <div class="section-title"><h2 id="shopTitle">Shop All</h2></div>
+        <div class="section-title"><h2 id="shopTitle"></h2></div>
         <div class="toolbar">
           <div class="chips" id="chips"></div>
           <select class="sort" id="sort" aria-label="Sort products">
@@ -56,7 +56,13 @@
       document.getElementById("colGrid").innerHTML = COLLECTIONS.map((c, i) => collectionCard(c, i)).join("");
 
       const chips = document.getElementById("chips");
-      chips.innerHTML = `<button class="chip" data-c="all">All</button>` +
+      // The main Collections page shows only the collection cards; products appear
+      // after picking a collection (?c=) or searching (?q=).
+      if (active === "all" && !q) { loadImages(); return; }
+      document.getElementById("allCollections").hidden = true;
+      document.getElementById("shopSection").hidden = false;
+
+      chips.innerHTML =
         COLLECTIONS.map((c) => `<button class="chip" data-c="${c.id}">${c.name.replace(" Collection", "")}</button>`).join("");
 
       const render = () => {
@@ -69,7 +75,7 @@
         document.getElementById("shopGrid").innerHTML = list.map((p) => productCard(p, { addBtn: true })).join("");
         document.getElementById("noResults").hidden = list.length > 0;
         const col = COLLECTIONS.find((c) => c.id === active);
-        document.getElementById("shopTitle").textContent = q ? `Results for “${q}”` : col ? col.name : "Shop All";
+        document.getElementById("shopTitle").textContent = q ? `Results for “${q}”` : col ? col.name : "";
         if (col) {
           document.getElementById("bannerTitle").textContent = col.name;
           document.getElementById("bannerSub").textContent = col.tag;
@@ -82,8 +88,6 @@
       });
       document.getElementById("sort").addEventListener("change", render);
       render();
-      // When arriving on a specific collection or search, skip the overview grid
-      if (active !== "all" || q) document.getElementById("allCollections").hidden = true;
     };
   </script>
 </body>
