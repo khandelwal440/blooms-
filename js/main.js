@@ -97,7 +97,7 @@ const PRODUCTS = [
   { id: "photo-memory-board", name: "Photo Memory Board", price: 1999, col: "hampers", img: "p-photo-wall.jpg", gallery: ["p-photo-wall-2.jpg", "p-photo-wall-3.jpg"] },
   { id: "evil-eye-favours", name: "Evil Eye Return Favours (Set of 10)", price: 999, col: "hampers", img: "p-evil-eye.jpg", gallery: ["p-evil-eye-2.jpg"] },
   // Creative accessories & décor
-  { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "accessories", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
+  { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "chenille", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
   { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 65, col: "resin", img: "p-letter-keychain.webp", gallery: ["p-initial-keychain.jpg", "p-initial-keychain-2.jpg"],
     desc: "Your initial in clear resin, filled with dried flower petals and gold flakes, on a gold keyring. Write the letter you want in the message box below.",
     details: ["Any letter A–Z in clear resin", "Real dried petals and gold flakes inside", "Gold keyring and chain", "Colours customised to your choice", "Lovely as return gifts and favours"] },
@@ -105,7 +105,7 @@ const PRODUCTS = [
   { id: "black-gold-name-plate", name: "Black & Gold Resin House Name Plate", price: 8000, col: "accessories", img: "p-nameplate-black.webp",
     desc: "A glossy black resin name plate for your home, with raised gold lettering, a gold stone border and your family name, symbol and house number.",
     details: ["Glossy black resin base", "Raised gold acrylic lettering", "Gold stone border detailing", "Personalised family name, symbol and house number", "Colours customised to your choice", "Made to welcome guests for years"] },
-  { id: "lily-keychain", name: "Red Lily Keychain", price: 249, col: "accessories", img: "p-lily-keychain.jpg" },
+  { id: "lily-keychain", name: "Red Lily Keychain", price: 90, col: "chenille", img: "p-lily-keychain.jpg" },
   { id: "bunny-ear-headband", name: "Bunny Ear Headband", price: 299, col: "accessories", img: "p-bunny-band.jpg", gallery: ["p-bunny-band-2.jpg"] },
   // Resin jewellery
   { id: "pressed-daisy-pendant", name: "Pressed Daisy Pendant", price: 799, col: "jewellery", img: "p-daisy-pendant.jpg" },
