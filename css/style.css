@@ -388,6 +388,17 @@ select.sort { border: 1px solid var(--gold-soft); background: #fff; padding: 7px
 .swatch.active { box-shadow: 0 0 0 2px var(--plum); }
 .check { display: flex; gap: 8px; align-items: center; font-size: .85rem; margin-bottom: 6px; }
 .check input { accent-color: var(--plum); }
+.opt-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.opt-choice { cursor: pointer; }
+.opt-choice input { position: absolute; opacity: 0; pointer-events: none; }
+.opt-choice span {
+  display: inline-block; padding: 8px 14px; border: 1px solid rgba(91,42,76,.25); border-radius: 999px;
+  font-size: .85rem; transition: .2s;
+}
+.opt-choice span em { font-style: normal; color: var(--gold); }
+.opt-choice input:checked + span { background: var(--plum); border-color: var(--plum); color: #fff; }
+.opt-choice input:checked + span em { color: #f1dcc0; }
+.opt-choice input:focus-visible + span { outline: 2px solid var(--gold); outline-offset: 2px; }
 textarea, .field {
   width: 100%; border: 1px solid var(--gold-soft); border-radius: 8px; padding: 10px 12px;
   font: inherit; font-size: .85rem; background: #fff; resize: vertical; outline: none;

@@ -31,7 +31,8 @@ const PRODUCTS = [
   { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 3499, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
   { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 2499, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
   { id: "anniversary-photo-frame", name: "Anniversary Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
-    desc: "A resin photo frame for anniversaries, with three of your photos, a gold-flake border, little butterflies and your wedding date." },
+    desc: "A resin photo frame for anniversaries, with three of your photos, a gold-flake border, little butterflies and your wedding date.",
+    options: { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wood stand", add: 150 }, { name: "Metal stand", add: 250 }] } },
   { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
   { id: "resin-pooja-thali", name: "Resin Pooja Thali", price: 1499, col: "resin", img: "p-pooja-thali.jpg", gallery: ["p-pooja-thali-2.jpg"] },
   { id: "ganesha-resin-platter", name: "Ganesha Resin Platter", price: 1799, col: "resin", img: "p-ganesh-platter.jpg" },
@@ -258,9 +259,12 @@ function toast(msg) {
   t.textContent = msg; t.classList.add("show");
   clearTimeout(t._t); t._t = setTimeout(() => t.classList.remove("show"), 2200);
 }
-function addToCart(id, qty = 1, note = "") {
-  const item = cart.find((i) => i.id === id && i.note === note);
-  if (item) item.qty += qty; else cart.push({ id, qty, note });
+// Unit price of a bag line: product price + any chosen option (e.g. a stand)
+const lineOpt = (p, i) => (p.options && i.opt ? p.options.choices.find((c) => c.name === i.opt) : null);
+const linePrice = (p, i) => p.price + (lineOpt(p, i)?.add || 0);
+function addToCart(id, qty = 1, note = "", opt = "") {
+  const item = cart.find((i) => i.id === id && i.note === note && (i.opt || "") === opt);
+  if (item) item.qty += qty; else cart.push({ id, qty, note, ...(opt ? { opt } : {}) });
   store.set("blooms-cart", cart); updateCart();
   toast("Added to your bag ♡");
 }
@@ -273,10 +277,10 @@ function updateCart() {
   else list.innerHTML = cart.map((i, idx) => {
     const p = PRODUCTS.find((x) => x.id === i.id); if (!p) return "";
     return `<div class="item"><div class="ph" data-img="${p.img}"></div>
-      <div><strong>${p.name}</strong><br>${i.qty} × ${rupee(p.price)}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
+      <div><strong>${p.name}</strong>${lineOpt(p, i)?.add ? `<br><small>${i.opt}</small>` : ""}<br>${i.qty} × ${rupee(linePrice(p, i))}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
       <button data-remove="${idx}" aria-label="Remove">✕</button></div>`;
   }).join("");
-  const total = cart.reduce((s, i) => s + (PRODUCTS.find((p) => p.id === i.id)?.price || 0) * i.qty, 0);
+  const total = cart.reduce((s, i) => { const p = PRODUCTS.find((x) => x.id === i.id); return s + (p ? linePrice(p, i) : 0) * i.qty; }, 0);
   $("#cartTotal").textContent = rupee(total);
   loadImages(list);
 }
