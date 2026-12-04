@@ -187,12 +187,12 @@ function renderFooter() {
       </div>
       <div class="footer-links">
         <a href="collections.html">Shop Collections</a><a href="contact.html">Contact Us</a>
-        <a href="about.html">About Us</a><a href="contact.html#shipping">Shipping &amp; Returns</a>
+        <a href="about.html">About Us</a><a href="contact.html#shipping">Order Returns</a>
         <a href="contact.html#custom">Custom Orders</a><a href="#" data-open-newsletter>Get ${"10%"} Off ♡</a>
       </div>
       <div class="socials">
-        <a href="#" aria-label="Instagram">${ICON.instagram}</a>
-        <a href="#" aria-label="WhatsApp">${ICON.whatsapp}</a>
+        <a href="https://www.instagram.com/.blooms_by_aditi/" target="_blank" rel="noopener" aria-label="Instagram">${ICON.instagram}</a>
+        <a href="https://wa.me/918955439467" target="_blank" rel="noopener" aria-label="WhatsApp">${ICON.whatsapp}</a>
         <a href="#" aria-label="Pinterest">${ICON.pinterest}</a>
         <a href="#" aria-label="YouTube">${ICON.youtube}</a>
       </div>
