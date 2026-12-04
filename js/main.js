@@ -135,7 +135,7 @@ function renderHeader() {
     <div class="container header-inner">
       <button class="icon-btn menu-toggle" aria-label="Open menu">${ICON.menu}</button>
       <a href="index.html" class="logo" aria-label="BLOOMS by Aditi — Home">
-        <img class="logo-mark" src="images/logo.png" alt="" width="64" height="64">
+        <img class="logo-mark" src="images/logo.png?v=2" alt="" width="64" height="64">
         <span class="logo-text"><strong>BLOOMS</strong><em>by Aditi</em></span>
       </a>
       <nav class="main-nav" aria-label="Main">
@@ -166,7 +166,7 @@ function renderFooter() {
     <div class="container footer-grid">
       <div>
         <a href="index.html" class="logo">
-          <img class="logo-mark" src="images/logo.png" alt="" width="64" height="64">
+          <img class="logo-mark" src="images/logo.png?v=2" alt="" width="64" height="64">
           <span class="logo-text"><strong>BLOOMS</strong><em>by Aditi</em></span>
         </a>
         <p class="footer-tag">Handcrafted with Love, Designed to Last.</p>
@@ -363,7 +363,7 @@ function renderNewsletterPopup() {
 
       <div class="nl-cover" id="nlCover">
         <div class="nl-face nl-front">
-          <img class="nl-seal" src="images/logo.png" alt="BLOOMS by Aditi">
+          <img class="nl-seal" src="images/logo.png?v=2" alt="BLOOMS by Aditi">
           <span class="script">A little letter<br>for you ♡</span>
           <small>from BLOOMS by Aditi</small>
         </div>
