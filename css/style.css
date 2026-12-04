@@ -19,7 +19,7 @@
   --shadow: 0 10px 30px rgba(91, 42, 76, 0.10);
   --shadow-sm: 0 4px 14px rgba(91, 42, 76, 0.08);
   --serif: "Alice", Georgia, serif;
-  --script: "Great Vibes", "Allura", cursive;
+  --script: "Alice", Georgia, serif;
   --sans: "Alice", Georgia, serif;
   --container: 1200px;
 }
