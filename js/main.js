@@ -14,7 +14,7 @@ const COLLECTIONS = [
   { id: "chenille", name: "Chenille", tag: "Bunches of handmade happiness.", img: "col-chenille.webp",
     about: "Soft, fuzzy flowers and keepsakes twisted by hand from chenille wire — bouquets and stems that never wilt.",
     details: ["Hand-twisted chenille (pipe-cleaner) flowers", "Wrapped in premium florist paper & ribbon", "Colours can be customised", "Never fades or wilts"] },
-  { id: "candles", name: "Scented Candles", tag: "Light up your little joys.", img: "col-candles.jpg",
+  { id: "candles", name: "Scented Candles", tag: "Light up your little joys.", img: "col-candles-cover.webp",
     about: "Small-batch candles, hand poured and decorated one at a time, in fragrances made for cosy evenings and gifting.",
     details: ["Hand-poured soy & gel wax", "Long-lasting fragrance", "Decorated by hand", "Trim the wick to 5mm before each burn"] },
   { id: "hampers", name: "Gift Hampers", tag: "Gifts with a heart.", img: "p-explosion-box.jpg",
