@@ -85,9 +85,9 @@ const PRODUCTS = [
   { id: "rose-bouquet-candle", name: "Rose Bouquet Pot Candle", price: 399, col: "candles", img: "p-rose-pot-candle.jpg", gallery: ["p-rose-pot-candle-2.jpg"] },
   { id: "blue-rose-pot-candle", name: "Blue Rose Pot Candle", price: 549, col: "candles", img: "p-blue-rose-candle.jpg", gallery: ["p-blue-rose-candle-2.jpg"] },
   { id: "teddy-candle", name: "Teddy Bear Candle", price: 449, col: "candles", img: "p-teddy-candle.jpg", gallery: ["p-teddy-candle-2.jpg"], best: true },
-  { id: "coffee-latte-candle", name: "Coffee Latte Candle", price: 499, col: "candles", img: "p-coffee-candle.jpg" },
+  { id: "coffee-latte-candle", name: "Coffee Latte Candle", price: 349, col: "candles", img: "p-coffee-candle.jpg" },
   { id: "sundae-dessert-candle", name: "Sundae Dessert Candle", price: 399, col: "candles", img: "p-sundae-candle.jpg" },
-  { id: "floral-gel-jar-candle", name: "Floral Gel Jar Candle", price: 599, col: "candles", img: "p-floral-jar.jpg" },
+  { id: "floral-gel-jar-candle", name: "Floral Gel Jar Candle", price: 349, col: "candles", img: "p-floral-jar.jpg" },
   // Gift hampers
   { id: "birthday-explosion-box", name: "Birthday Explosion Box", price: 1999, col: "hampers", img: "p-explosion-box.jpg", best: true },
   { id: "chocolate-cake-hamper", name: "Chocolate Cake Hamper", price: 2499, col: "hampers", img: "p-cake-hamper.jpg", gallery: ["p-cake-hamper-2.jpg", "p-cake-hamper-3.jpg"] },
