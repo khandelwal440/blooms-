@@ -72,12 +72,11 @@ const PRODUCTS = [
     details: ["Preserved varmala / wedding flower petals", "Your couple photograph set in resin", "Personalised names and wedding date", "Pearl and gold flake detailing", "Colours customised to your choice", "A forever keepsake of your big day"],
     options: STANDS },
   // Chenille
-  { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1299, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
+  { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1150, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
   { id: "lavender-lily-bouquet", name: "Lavender Lily Bouquet", price: 1499, col: "chenille", img: "p-lavender-lily.jpg", gallery: ["p-lavender-lily-2.jpg", "p-lavender-lily-3.jpg"], best: true },
   { id: "single-lily-wrap", name: "Single Lily Wrap", price: 399, col: "chenille", img: "p-lily-wrap.jpg", gallery: ["p-lily-wrap-2.jpg"] },
   { id: "pink-tulip-bouquet", name: "Pink Tulip & Lily Bouquet", price: 1199, col: "chenille", img: "p-tulip-bouquet.jpg" },
   { id: "blue-birthday-bouquet", name: "Blue Birthday Bouquet", price: 999, col: "chenille", img: "p-blue-bouquet.jpg", gallery: ["p-blue-bouquet-2.jpg"] },
-  { id: "sunflower-stem", name: "Sunflower Stem", price: 349, col: "chenille", img: "p-sunflower.jpg" },
   // Candles
   { id: "jamun-shot-candle", name: "Jamun Shot Soy Candle", price: 549, col: "candles", img: "p-jamun-candle.jpg", gallery: ["p-jamun-candle-2.jpg", "p-jamun-candle-3.jpg"], best: true },
   { id: "caramel-latte-candle", name: "Caramel Latte Soy Candle", price: 549, col: "candles", img: "p-caramel-candle.jpg" },
