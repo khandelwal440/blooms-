@@ -353,6 +353,8 @@ p { margin: 0 0 1em; }
 .page-banner.ph::after { display: none; }
 .page-banner h1 { color: #fff; font-size: clamp(2.2rem, 4vw, 3.2rem); margin: 0; }
 .page-banner .script { color: #f6e2ec; font-size: 1.5rem; }
+.banner-bold h1, .banner-bold .script { font-weight: 700; text-shadow: 0 2px 12px rgba(80,30,60,.35); }
+.banner-bold .script { color: #fff; }
 .breadcrumbs { font-size: .8rem; color: var(--muted); padding: 18px 0 0; }
 .breadcrumbs a:hover { color: var(--plum); }
 
