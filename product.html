@@ -30,13 +30,9 @@
         <h5>Craftsmanship Details</h5>
         <ul id="pDetails"></ul>
 
-        <h5>Colour</h5>
-        <div class="swatches" id="swatches">
-          <button class="swatch active" style="background:#d8b98a" aria-label="Gold"></button>
-          <button class="swatch" style="background:#9c7a6a" aria-label="Mocha"></button>
-          <button class="swatch" style="background:#5b2a4c" aria-label="Plum"></button>
-          <button class="swatch" style="background:#d9b3bd" aria-label="Blush"></button>
-        </div>
+        <h5>Colour <span class="h5-note">— customisable</span></h5>
+        <p class="colour-note">Every piece is made to order, so we can make it in the colours you like.</p>
+        <input class="field colour-input" id="colour" maxlength="60" placeholder="Your colour(s), e.g. pastel pink &amp; gold" aria-label="Your colour choice">
 
         <div id="optBox" hidden>
           <h5 id="optLabel"></h5>
@@ -83,7 +79,7 @@
         `<a href="index.html">Home</a> / <a href="collections.html?c=${col.id}">${col.name}</a> / ${p.name}`;
       document.getElementById("pName").textContent = p.name;
       document.getElementById("pDesc").textContent = p.desc || col.about;
-      document.getElementById("pDetails").innerHTML = col.details.map((d) => `<li>${d}</li>`).join("");
+      document.getElementById("pDetails").innerHTML = (p.details || col.details).map((d) => `<li>${d}</li>`).join("");
 
       const priceEl = document.getElementById("pPrice");
       const optName = document.getElementById("optName");
@@ -124,10 +120,6 @@
         setMain(b.dataset.src);
       });
 
-      document.getElementById("swatches").addEventListener("click", (e) => {
-        const s = e.target.closest(".swatch"); if (!s) return;
-        document.querySelectorAll(".swatch").forEach((x) => x.classList.toggle("active", x === s));
-      });
 
       const qty = document.getElementById("qty");
       const clamp = (n) => Math.max(1, Math.min(20, parseInt(n) || 1));
@@ -135,7 +127,7 @@
       document.getElementById("qPlus").onclick = () => qty.value = clamp(+qty.value + 1);
       qty.onchange = () => qty.value = clamp(qty.value);
 
-      const add = () => addToCart(p.id, clamp(qty.value), document.getElementById("note").value.trim(), opt);
+      const add = () => addToCart(p.id, clamp(qty.value), document.getElementById("note").value.trim(), opt, document.getElementById("colour").value.trim());
       document.getElementById("addBtn").onclick = add;
       document.getElementById("buyBtn").onclick = () => { add(); openCart(true); };
 

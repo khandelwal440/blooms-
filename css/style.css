@@ -388,6 +388,9 @@ select.sort { border: 1px solid var(--gold-soft); background: #fff; padding: 7px
 .swatch.active { box-shadow: 0 0 0 2px var(--plum); }
 .check { display: flex; gap: 8px; align-items: center; font-size: .85rem; margin-bottom: 6px; }
 .check input { accent-color: var(--plum); }
+.h5-note { font-weight: 400; text-transform: none; letter-spacing: 0; color: var(--gold); }
+.colour-note { font-size: .82rem; margin: -2px 0 8px; opacity: .85; }
+.colour-input { width: 100%; }
 .opt-choices { display: flex; flex-wrap: wrap; gap: 8px; }
 .opt-choice { cursor: pointer; }
 .opt-choice input { position: absolute; opacity: 0; pointer-events: none; }

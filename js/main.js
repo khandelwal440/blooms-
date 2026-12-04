@@ -33,10 +33,14 @@ const PRODUCTS = [
   // Resin
   { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 3499, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
   { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 2499, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
-  { id: "anniversary-photo-frame", name: "Anniversary Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
-    desc: "A resin photo frame for anniversaries, with three of your photos, a gold-flake border, little butterflies and your wedding date.",
+  { id: "anniversary-photo-frame", name: "12-Inch Customised Anniversary Resin Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
+    desc: "Turn your most precious love story into a timeless keepsake! This beautifully handcrafted 12-inch personalised resin anniversary photo frame is designed to celebrate love, togetherness and unforgettable memories. Featuring three of your favourite photographs, a personalised anniversary message and date, it is finished with luxurious gold foil detailing, delicate butterfly accents and a stunning textured border. Whether it's a silver anniversary, a wedding milestone or a surprise gift for your loved ones, this frame makes every celebration extra special.",
+    details: ["Size: 12 inches", "Premium handmade resin finish", "Customised with your favourite photographs", "Personalised names, dates and messages", "Elegant gold foil detailing", "Beautiful butterfly embellishments", "A unique keepsake for anniversaries and special occasions"],
     options: { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wood stand", add: 150 }, { name: "Metal stand", add: 250 }] } },
   { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
+  { id: "mini-pooja-plate-diya", name: "4-Inch Handmade Resin Pooja Plate with Diya Holders", price: 0, col: "resin", img: "p-pooja-plate-4in.jpg", draft: true, // hidden until photo + price arrive
+    desc: "Add a touch of elegance and devotion to your festive rituals with this beautifully handcrafted 4-inch resin pooja plate. Featuring a soothing pastel blue finish, a graceful golden Lord Ganesha design, and exquisite gold leaf embellishments with pearl and stone detailing, this mini pooja plate is a perfect blend of tradition and luxury. The two elegant golden diya holders make it ideal for daily prayers, festive celebrations, and spiritual gifting.",
+    details: ["Size: 4 inches", "Premium handmade resin finish", "Two golden diya holders", "Elegant Ganesha design", "Pearl, stone and golden leaf embellishments", "Perfect for pooja, festive décor and gifting"] },
   { id: "resin-pooja-thali", name: "Resin Pooja Thali", price: 1499, col: "resin", img: "p-pooja-thali.jpg", gallery: ["p-pooja-thali-2.jpg"] },
   { id: "ganesha-resin-platter", name: "Ganesha Resin Platter", price: 1799, col: "resin", img: "p-ganesh-platter.jpg" },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"] },
@@ -77,7 +81,7 @@ const PRODUCTS = [
   { id: "pressed-daisy-pendant", name: "Pressed Daisy Pendant", price: 799, col: "jewellery", img: "p-daisy-pendant.jpg" },
   { id: "resin-heart-studs", name: "Resin Heart Studs", price: 349, col: "jewellery", img: "p-heart-studs.jpg" },
   { id: "floral-drop-pendant", name: "Floral Drop Pendant", price: 499, col: "jewellery", img: "p-drop-pendant.jpg" },
-];
+].filter((p) => !p.draft); // `draft: true` keeps a product off the site
 
 const IMG_PATH = "images/";
 const rupee = (n) => "₹" + n.toLocaleString("en-IN");
@@ -265,9 +269,9 @@ function toast(msg) {
 // Unit price of a bag line: product price + any chosen option (e.g. a stand)
 const lineOpt = (p, i) => (p.options && i.opt ? p.options.choices.find((c) => c.name === i.opt) : null);
 const linePrice = (p, i) => p.price + (lineOpt(p, i)?.add || 0);
-function addToCart(id, qty = 1, note = "", opt = "") {
-  const item = cart.find((i) => i.id === id && i.note === note && (i.opt || "") === opt);
-  if (item) item.qty += qty; else cart.push({ id, qty, note, ...(opt ? { opt } : {}) });
+function addToCart(id, qty = 1, note = "", opt = "", colour = "") {
+  const item = cart.find((i) => i.id === id && i.note === note && (i.opt || "") === opt && (i.colour || "") === colour);
+  if (item) item.qty += qty; else cart.push({ id, qty, note, ...(opt ? { opt } : {}), ...(colour ? { colour } : {}) });
   store.set("blooms-cart", cart); updateCart();
   toast("Added to your bag ♡");
 }
@@ -280,7 +284,7 @@ function updateCart() {
   else list.innerHTML = cart.map((i, idx) => {
     const p = PRODUCTS.find((x) => x.id === i.id); if (!p) return "";
     return `<div class="item"><div class="ph" data-img="${p.img}"></div>
-      <div><strong>${p.name}</strong>${lineOpt(p, i)?.add ? `<br><small>${i.opt}</small>` : ""}<br>${i.qty} × ${rupee(linePrice(p, i))}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
+      <div><strong>${p.name}</strong>${lineOpt(p, i)?.add ? `<br><small>${i.opt}</small>` : ""}${i.colour ? `<br><small>Colour: ${i.colour.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])}</small>` : ""}<br>${i.qty} × ${rupee(linePrice(p, i))}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
       <button data-remove="${idx}" aria-label="Remove">✕</button></div>`;
   }).join("");
   const total = cart.reduce((s, i) => { const p = PRODUCTS.find((x) => x.id === i.id); return s + (p ? linePrice(p, i) : 0) * i.qty; }, 0);
