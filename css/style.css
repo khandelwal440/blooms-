@@ -422,6 +422,11 @@ textarea:focus, .field:focus { border-color: var(--plum); }
 .story-grid .ph { aspect-ratio: 4/3.4; border-radius: var(--radius); box-shadow: var(--shadow); }
 .story-grid h2 { font-size: 2.4rem; }
 .story-grid.story-solo { grid-template-columns: 1fr; max-width: 760px; text-align: center; }
+.story-sub { font-size: 1.15rem; color: var(--gold); margin: -6px 0 28px; }
+.story-text p { line-height: 1.85; margin: 0 0 1.1em; }
+.story-text .story-line { font-size: 1.35rem; color: var(--plum); margin: 1.6em 0; }
+.story-text .story-end { font-size: 1.25rem; color: var(--plum); margin-top: 1.8em; }
+.story-text .story-tag { letter-spacing: .2em; text-transform: uppercase; font-size: .8rem; color: var(--muted); margin-bottom: 28px; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; gap: 10px; margin-top: 50px; }
 .stats strong { font-family: var(--serif); font-size: 2rem; color: var(--plum); display: block; font-weight: 500; }
 .stats span { font-size: .8rem; color: var(--muted); }
