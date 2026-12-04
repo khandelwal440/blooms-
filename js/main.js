@@ -90,7 +90,7 @@ const PRODUCTS = [
   { id: "floral-gel-jar-candle", name: "Floral Gel Jar Candle", price: 349, col: "candles", img: "p-floral-jar.jpg" },
   // Gift hampers
   { id: "birthday-explosion-box", name: "Birthday Explosion Box", price: 1999, col: "hampers", img: "p-explosion-box.jpg", best: true },
-  { id: "chocolate-cake-hamper", name: "Chocolate Cake Hamper", price: 2499, col: "hampers", img: "p-cake-hamper.jpg", gallery: ["p-cake-hamper-2.jpg", "p-cake-hamper-3.jpg"] },
+  { id: "chocolate-cake-hamper", name: "Chocolate Cake Hamper", price: 1999, col: "hampers", img: "p-cake-hamper.jpg", gallery: ["p-cake-hamper-2.jpg", "p-cake-hamper-3.jpg"] },
   { id: "snack-hamper", name: "Celebration Snack Hamper", price: 799, col: "hampers", img: "p-snack-hamper.jpg", gallery: ["p-snack-hamper-2.jpg"] },
   { id: "chocolate-bouquet", name: "Chocolate Bouquet", price: 1499, col: "hampers", img: "p-choco-bouquet.jpg", gallery: ["p-choco-bouquet-2.jpg"] },
   { id: "photo-memory-board", name: "Photo Memory Board", price: 899, col: "hampers", img: "p-photo-wall.jpg", gallery: ["p-photo-wall-2.jpg", "p-photo-wall-3.jpg"] },
@@ -105,9 +105,8 @@ const PRODUCTS = [
     details: ["Glossy black resin base", "Raised gold acrylic lettering", "Gold stone border detailing", "Personalised family name, symbol and house number", "Colours customised to your choice", "Made to welcome guests for years"] },
   { id: "lily-keychain", name: "Red Lily Keychain", price: 90, col: "chenille", img: "p-lily-keychain.jpg" },
   // Resin jewellery
-  { id: "pressed-daisy-pendant", name: "Pressed Daisy Pendant", price: 799, col: "jewellery", img: "p-daisy-pendant.jpg" },
-  { id: "resin-heart-studs", name: "Resin Heart Studs", price: 349, col: "jewellery", img: "p-heart-studs.jpg" },
-  { id: "floral-drop-pendant", name: "Floral Drop Pendant", price: 499, col: "jewellery", img: "p-drop-pendant.jpg" },
+  { id: "resin-heart-studs", name: "Resin Heart Studs", price: 149, col: "jewellery", img: "p-heart-studs.jpg" },
+  { id: "floral-drop-pendant", name: "Floral Drop Pendant", price: 299, col: "jewellery", img: "p-drop-pendant.jpg" },
 ].filter((p) => !p.draft); // `draft: true` keeps a product off the site
 
 const IMG_PATH = "images/";
