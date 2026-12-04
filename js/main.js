@@ -28,18 +28,21 @@ const COLLECTIONS = [
     details: ["Handmade in chenille or resin", "Initials & names available", "Lightweight & sturdy", "Perfect as return favours"] },
 ];
 
+// Stand choice for photo frames & plaques (price added to the product price)
+const STANDS = { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wooden stand", add: 150 }, { name: "Plastic stand", add: 200 }, { name: "Metal stand", add: 250 }] };
+
 // `img` is the main photo, `gallery` lists extra photos (all in /images).
 const PRODUCTS = [
   // Resin
   { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 7500, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
   { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 4000, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true,
-    options: { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wooden stand", add: 150 }, { name: "Plastic stand", add: 200 }, { name: "Metal stand", add: 250 }] } },
+    options: STANDS },
   { id: "anniversary-photo-frame", name: "12-Inch Customised Anniversary Resin Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
     desc: "Turn your most precious love story into a timeless keepsake! This beautifully handcrafted 12-inch personalised resin anniversary photo frame is designed to celebrate love, togetherness and unforgettable memories. Featuring three of your favourite photographs, a personalised anniversary message and date, it is finished with luxurious gold foil detailing, delicate butterfly accents and a stunning textured border. Whether it's a silver anniversary, a wedding milestone or a surprise gift for your loved ones, this frame makes every celebration extra special.",
     details: ["Size: 12 inches", "Premium handmade resin finish", "Customised with your favourite photographs", "Personalised names, dates and messages", "Elegant gold foil detailing", "Beautiful butterfly embellishments", "A unique keepsake for anniversaries and special occasions"],
-    options: { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wooden stand", add: 150 }, { name: "Plastic stand", add: 200 }, { name: "Metal stand", add: 250 }] } },
+    options: STANDS },
   { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
-  { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"] },
+  { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"], options: STANDS },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
   // Chenille
   { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1299, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
