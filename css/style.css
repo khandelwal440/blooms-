@@ -18,9 +18,9 @@
   --radius: 14px;
   --shadow: 0 10px 30px rgba(91, 42, 76, 0.10);
   --shadow-sm: 0 4px 14px rgba(91, 42, 76, 0.08);
-  --serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --serif: "Alice", Georgia, serif;
   --script: "Great Vibes", "Allura", cursive;
-  --sans: "Jost", "Poppins", system-ui, sans-serif;
+  --sans: "Alice", Georgia, serif;
   --container: 1200px;
 }
 
@@ -39,7 +39,7 @@ body {
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; }
-h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; color: var(--plum); margin: 0 0 .5em; line-height: 1.15; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; color: var(--plum); margin: 0 0 .5em; line-height: 1.15; }
 p { margin: 0 0 1em; }
 .container { width: min(var(--container), 100% - 40px); margin-inline: auto; }
 .script { font-family: var(--script); font-weight: 400; color: var(--plum-soft); }
