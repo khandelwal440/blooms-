@@ -106,7 +106,6 @@ const PRODUCTS = [
     desc: "A glossy black resin name plate for your home, with raised gold lettering, a gold stone border and your family name, symbol and house number.",
     details: ["Glossy black resin base", "Raised gold acrylic lettering", "Gold stone border detailing", "Personalised family name, symbol and house number", "Colours customised to your choice", "Made to welcome guests for years"] },
   { id: "lily-keychain", name: "Red Lily Keychain", price: 90, col: "chenille", img: "p-lily-keychain.jpg" },
-  { id: "bunny-ear-headband", name: "Bunny Ear Headband", price: 299, col: "accessories", img: "p-bunny-band.jpg", gallery: ["p-bunny-band-2.jpg"] },
   // Resin jewellery
   { id: "pressed-daisy-pendant", name: "Pressed Daisy Pendant", price: 799, col: "jewellery", img: "p-daisy-pendant.jpg" },
   { id: "resin-heart-studs", name: "Resin Heart Studs", price: 349, col: "jewellery", img: "p-heart-studs.jpg" },
