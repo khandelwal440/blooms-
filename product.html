@@ -38,6 +38,10 @@
           <h5 id="optLabel"></h5>
           <div class="opt-choices" id="optChoices"></div>
         </div>
+        <div id="optBox2" hidden>
+          <h5 id="optLabel2"></h5>
+          <div class="opt-choices" id="optChoices2"></div>
+        </div>
 
         <h5>Customisation</h5>
         <label class="check"><input type="checkbox" id="optName"> Add Name / Initials (+₹200)</label>
@@ -83,18 +87,23 @@
       const priceEl = document.getElementById("pPrice");
       const optName = document.getElementById("optName");
       // Product options with their own price (e.g. stand for the anniversary frame)
-      let opt = "";
-      const optChoices = document.getElementById("optChoices");
-      if (p.options) {
-        document.getElementById("optBox").hidden = false;
-        document.getElementById("optLabel").textContent = p.options.label;
-        opt = p.options.choices[0].name;
-        optChoices.innerHTML = p.options.choices.map((c, i) =>
-          `<label class="opt-choice"><input type="radio" name="opt" value="${c.name}" ${i === 0 ? "checked" : ""}>
+      let opt = "", opt2 = "";
+      // Build one group of choice pills; returns the first choice's name
+      const buildOpts = (group, n, onPick) => {
+        if (!group) return "";
+        const box = document.getElementById("optChoices" + n);
+        document.getElementById("optBox" + n).hidden = false;
+        document.getElementById("optLabel" + n).textContent = group.label;
+        box.innerHTML = group.choices.map((c, i) =>
+          `<label class="opt-choice"><input type="radio" name="opt${n}" value="${c.name}" ${i === 0 ? "checked" : ""}>
              <span>${c.name}${c.add ? ` <em>+${rupee(c.add)}</em>` : ""}</span></label>`).join("");
-        optChoices.addEventListener("change", (e) => { opt = e.target.value; updPrice(); });
-      }
-      const optAdd = () => (p.options?.choices.find((c) => c.name === opt)?.add || 0);
+        box.addEventListener("change", (e) => { onPick(e.target.value); updPrice(); });
+        return group.choices[0].name;
+      };
+      opt = buildOpts(p.options, "", (v) => opt = v);
+      opt2 = buildOpts(p.options2, "2", (v) => opt2 = v);
+      const optAdd = () => (p.options?.choices.find((c) => c.name === opt)?.add || 0)
+        + (p.options2?.choices.find((c) => c.name === opt2)?.add || 0);
       const updPrice = () => priceEl.textContent = rupee(p.price + optAdd() + (optName.checked ? 200 : 0));
       optName.onchange = updPrice; updPrice();
 
@@ -126,7 +135,7 @@
       document.getElementById("qPlus").onclick = () => qty.value = clamp(+qty.value + 1);
       qty.onchange = () => qty.value = clamp(qty.value);
 
-      const add = () => addToCart(p.id, clamp(qty.value), document.getElementById("note").value.trim(), opt, document.getElementById("colour").value.trim());
+      const add = () => addToCart(p.id, clamp(qty.value), document.getElementById("note").value.trim(), opt, document.getElementById("colour").value.trim(), opt2);
       document.getElementById("addBtn").onclick = add;
       document.getElementById("buyBtn").onclick = () => { add(); openCart(true); };
 

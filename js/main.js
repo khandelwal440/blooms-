@@ -50,6 +50,11 @@ const PRODUCTS = [
     options: { label: "Set", choices: [{ name: "Set of 2", add: 0 }, { name: "Set of 4", add: 250 }, { name: "Set of 6", add: 500 }] } },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"], options: STANDS },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
+  { id: "preserved-bouquet-frame", name: "Preserved Bouquet Resin Frame", price: 500, col: "varmala", img: "p-bouquet-frame.webp",
+    desc: "Your bouquet or varmala roses, dried and preserved in a pearl-white resin frame, personalised with your names, date and a little message.",
+    details: ["Your own roses or bouquet, dried and preserved", "Pearl-white resin with a wavy edge", "Personalised names, date and message", "Colours customised to your choice", "Choose 6, 8 or 12 inches"],
+    options: { label: "Size", choices: [{ name: "6 inch", add: 0 }, { name: "8 inch", add: 400 }, { name: "12 inch", add: 1000 }] },
+    options2: STANDS },
   { id: "petal-pearl-photo-plaque", name: "Petal & Pearl Wedding Photo Plaque", price: 2000, col: "varmala", img: "p-petal-pearl-plaque.webp",
     desc: "Your varmala or wedding flower petals, preserved in resin around your favourite couple photo, finished with pearls and gold flakes and personalised with your names and wedding date.",
     details: ["Preserved varmala / wedding flower petals", "Your couple photograph set in resin", "Personalised names and wedding date", "Pearl and gold flake detailing", "Colours customised to your choice", "A forever keepsake of your big day"],
@@ -274,10 +279,14 @@ function toast(msg) {
 }
 // Unit price of a bag line: product price + any chosen option (e.g. a stand)
 const lineOpt = (p, i) => (p.options && i.opt ? p.options.choices.find((c) => c.name === i.opt) : null);
-const linePrice = (p, i) => p.price + (lineOpt(p, i)?.add || 0);
-function addToCart(id, qty = 1, note = "", opt = "", colour = "") {
-  const item = cart.find((i) => i.id === id && i.note === note && (i.opt || "") === opt && (i.colour || "") === colour);
-  if (item) item.qty += qty; else cart.push({ id, qty, note, ...(opt ? { opt } : {}), ...(colour ? { colour } : {}) });
+const lineOpt2 = (p, i) => (p.options2 && i.opt2 ? p.options2.choices.find((c) => c.name === i.opt2) : null);
+const linePrice = (p, i) => p.price + (lineOpt(p, i)?.add || 0) + (lineOpt2(p, i)?.add || 0);
+// Option names shown under a bag line (a free "No stand" is left out)
+const lineOptText = (p, i) => [[p.options, lineOpt(p, i)], [p.options2, lineOpt2(p, i)]]
+  .filter(([g, c]) => c && (c.add || g.label !== "Stand")).map(([, c]) => c.name).join(" · ");
+function addToCart(id, qty = 1, note = "", opt = "", colour = "", opt2 = "") {
+  const item = cart.find((i) => i.id === id && i.note === note && (i.opt || "") === opt && (i.opt2 || "") === opt2 && (i.colour || "") === colour);
+  if (item) item.qty += qty; else cart.push({ id, qty, note, ...(opt ? { opt } : {}), ...(opt2 ? { opt2 } : {}), ...(colour ? { colour } : {}) });
   store.set("blooms-cart", cart); updateCart();
   toast("Added to your bag ♡");
 }
@@ -290,7 +299,7 @@ function updateCart() {
   else list.innerHTML = cart.map((i, idx) => {
     const p = PRODUCTS.find((x) => x.id === i.id); if (!p) return "";
     return `<div class="item"><div class="ph" data-img="${p.img}"></div>
-      <div><strong>${p.name}</strong>${lineOpt(p, i)?.add ? `<br><small>${i.opt}</small>` : ""}${i.colour ? `<br><small>Colour: ${i.colour.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])}</small>` : ""}<br>${i.qty} × ${rupee(linePrice(p, i))}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
+      <div><strong>${p.name}</strong>${lineOptText(p, i) ? `<br><small>${lineOptText(p, i)}</small>` : ""}${i.colour ? `<br><small>Colour: ${i.colour.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])}</small>` : ""}<br>${i.qty} × ${rupee(linePrice(p, i))}${i.note ? `<br><small>“${i.note}”</small>` : ""}</div>
       <button data-remove="${idx}" aria-label="Remove">✕</button></div>`;
   }).join("");
   const total = cart.reduce((s, i) => { const p = PRODUCTS.find((x) => x.id === i.id); return s + (p ? linePrice(p, i) : 0) * i.qty; }, 0);
