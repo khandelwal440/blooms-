@@ -83,7 +83,7 @@ const PRODUCTS = [
   { id: "strawberry-latte-candle", name: "Strawberry Latte Soy Candle", price: 399, col: "candles", img: "p-strawberry-candle.jpg" },
   { id: "ice-berg-candle", name: "Ice Berg Soy Candle", price: 399, col: "candles", img: "p-iceberg-candle.jpg" },
   { id: "rose-bouquet-candle", name: "Rose Bouquet Pot Candle", price: 399, col: "candles", img: "p-rose-pot-candle.jpg", gallery: ["p-rose-pot-candle-2.jpg"] },
-  { id: "blue-rose-pot-candle", name: "Blue Rose Pot Candle", price: 849, col: "candles", img: "p-blue-rose-candle.jpg", gallery: ["p-blue-rose-candle-2.jpg"] },
+  { id: "blue-rose-pot-candle", name: "Blue Rose Pot Candle", price: 549, col: "candles", img: "p-blue-rose-candle.jpg", gallery: ["p-blue-rose-candle-2.jpg"] },
   { id: "teddy-candle", name: "Teddy Bear Candle", price: 449, col: "candles", img: "p-teddy-candle.jpg", gallery: ["p-teddy-candle-2.jpg"], best: true },
   { id: "coffee-latte-candle", name: "Coffee Latte Candle", price: 499, col: "candles", img: "p-coffee-candle.jpg" },
   { id: "sundae-dessert-candle", name: "Sundae Dessert Candle", price: 399, col: "candles", img: "p-sundae-candle.jpg" },
