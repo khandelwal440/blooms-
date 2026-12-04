@@ -32,6 +32,7 @@ const COLLECTIONS = [
 ];
 
 // Stand choice for photo frames & plaques (price added to the product price)
+const COASTER_SETS = { label: "Set", choices: [{ name: "Set of 2", add: 0 }, { name: "Set of 4", add: 250 }, { name: "Set of 6", add: 500 }] };
 const STANDS = { label: "Stand", choices: [{ name: "No stand", add: 0 }, { name: "Wooden stand", add: 150 }, { name: "Plastic stand", add: 200 }, { name: "Metal stand", add: 250 }] };
 
 // `img` is the main photo, `gallery` lists extra photos (all in /images).
@@ -47,11 +48,15 @@ const PRODUCTS = [
   { id: "rose-petal-coasters", name: "Rose Petal Resin Coasters", price: 250, col: "resin", img: "p-rose-coasters.webp",
     desc: "Clear round resin coasters filled with real rose petals and gold flakes, finished with a delicate gold rim. A pretty, practical gift for any home.",
     details: ["Real dried rose petals set in clear resin", "Gold flake detailing and gold-edged rim", "Round coasters, handmade one by one", "Colours customised to your choice", "Choose a set of 2, 4 or 6"],
-    options: { label: "Set", choices: [{ name: "Set of 2", add: 0 }, { name: "Set of 4", add: 250 }, { name: "Set of 6", add: 500 }] } },
+    options: COASTER_SETS },
   { id: "rosebud-resin-coasters", name: "Rosebud Resin Coasters", price: 250, col: "resin", img: "p-rosebud-coasters.webp",
     desc: "Clear round resin coasters with whole dried rosebuds on their stems and gold flakes, made by hand one by one.",
     details: ["Whole dried rosebuds with stems", "Crystal-clear resin with gold flakes", "Round coasters, handmade one by one", "Colours customised to your choice", "Choose a set of 2, 4 or 6"],
-    options: { label: "Set", choices: [{ name: "Set of 2", add: 0 }, { name: "Set of 4", add: 250 }, { name: "Set of 6", add: 500 }] } },
+    options: COASTER_SETS },
+  { id: "white-rose-petal-coasters", name: "White Marble Rose Petal Coasters", price: 250, col: "resin", img: "p-white-petal-coasters.webp",
+    desc: "Round coasters in pearly white resin, swept with crushed rose petals and gold flakes and finished with a gold rim.",
+    details: ["Pearly white resin base", "Crushed dried rose petals and gold flakes", "Gold-edged rim", "Colours customised to your choice", "Choose a set of 2, 4 or 6"],
+    options: COASTER_SETS },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"], options: STANDS },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
   { id: "preserved-bouquet-frame", name: "Preserved Bouquet Resin Frame", price: 500, col: "varmala", img: "p-bouquet-frame.webp",
