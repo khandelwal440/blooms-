@@ -17,7 +17,7 @@ const COLLECTIONS = [
   { id: "candles", name: "Scented Candles", tag: "Light up your little joys.", img: "col-candles-cover.webp",
     about: "Small-batch candles, hand poured and decorated one at a time, in fragrances made for cosy evenings and gifting.",
     details: ["Hand-poured soy & gel wax", "Long-lasting fragrance", "Decorated by hand", "Trim the wick to 5mm before each burn"] },
-  { id: "hampers", name: "Gift Hampers", tag: "Gifts with a heart.", img: "p-explosion-box.jpg",
+  { id: "hampers", name: "Gift Hampers", tag: "Gifts with a heart.", img: "col-hampers.webp",
     about: "Hampers, boxes and bouquets put together around the person you're gifting — their photos, favourite treats and little notes.",
     details: ["Curated & packed by hand", "Add photos, names & a handwritten note", "Made for birthdays, anniversaries & festivals", "Tell us your budget — we'll build around it"] },
   { id: "jewellery", name: "Resin Jewellery", tag: "Adorn with artistry.", img: "col-jewellery.webp",
