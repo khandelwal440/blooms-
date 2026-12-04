@@ -26,6 +26,9 @@ const COLLECTIONS = [
   { id: "accessories", name: "Creative Accessories & Décor", tag: "Add a touch of art.", img: "p-chenille-keychain.jpg",
     about: "Little handmade things that make everyday moments brighter — keychains, bookmarks, hair bands and more.",
     details: ["Handmade in chenille or resin", "Initials & names available", "Lightweight & sturdy", "Perfect as return favours"] },
+  { id: "platters", name: "Wedding Platters", tag: "Made for your big day.", img: "p-wedding-invite-3.jpg",
+    about: "Handmade resin platters for your wedding rituals — ring ceremony, haldi, mehendi and more, personalised with your names and date.",
+    details: ["Hand-poured premium resin", "Names, dates & colours customised", "Gold leaf, pearls & dried flowers", "Handmade to order for your wedding"] },
 ];
 
 // Stand choice for photo frames & plaques (price added to the product price)

@@ -18,7 +18,7 @@
     <section class="page-banner ph" data-img="banner-collections.jpg">
       <div>
         <h1 id="bannerTitle">Our Collections</h1>
-        <p class="script" id="bannerSub">Seven creative collections. Endless possibilities.</p>
+        <p class="script" id="bannerSub">Eight creative collections. Endless possibilities.</p>
       </div>
     </section>
 
@@ -75,7 +75,10 @@
         if (s === "high") list.sort((a, b) => b.price - a.price);
         if (s === "az") list.sort((a, b) => a.name.localeCompare(b.name));
         document.getElementById("shopGrid").innerHTML = list.map((p) => productCard(p, { addBtn: true })).join("");
-        document.getElementById("noResults").hidden = list.length > 0;
+        const empty = document.getElementById("noResults");
+        empty.hidden = list.length > 0;
+        empty.innerHTML = q ? "No products match your search."
+          : `New pieces coming soon ♡<br><a href="contact.html#custom">Ask us for a custom order →</a>`;
         const col = COLLECTIONS.find((c) => c.id === active);
         document.getElementById("shopTitle").textContent = q ? `Results for “${q}”` : col ? col.name : "";
         if (col) {
