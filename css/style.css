@@ -191,7 +191,10 @@ p { margin: 0 0 1em; }
 .section-title p.script { font-size: 1.6rem; margin-top: -4px; }
 
 /* ---------- Collection cards ---------- */
-.collections-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.collections-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px; }
+/* Desktop: 4 collections on the first row, the other 3 centred below */
+.collections-grid > *, .collections-page-grid > * { grid-column: span 2; }
+.collections-grid > :nth-child(5), .collections-page-grid > :nth-child(5) { grid-column: 2 / span 2; }
 .collection-card {
   background: var(--white);
   border: 1px solid rgba(216,192,161,.55);
@@ -353,7 +356,7 @@ p { margin: 0 0 1em; }
 .breadcrumbs a:hover { color: var(--plum); }
 
 /* ---------- Collections page ---------- */
-.collections-page-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.collections-page-grid { display: grid; grid-template-columns: repeat(8, 1fr); gap: 26px; }
 .collections-page-grid .collection-card .ph { aspect-ratio: 4/3; }
 .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 26px; flex-wrap: wrap; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; }
@@ -580,7 +583,9 @@ textarea:focus, .field:focus { border-color: var(--plum); }
    Responsive
    ========================================================= */
 @media (max-width: 1100px) {
-  .collections-grid { grid-template-columns: repeat(3, 1fr); }
+  .collections-grid, .collections-page-grid { grid-template-columns: repeat(3, 1fr); }
+  .collections-grid > *, .collections-page-grid > *,
+  .collections-grid > :nth-child(5), .collections-page-grid > :nth-child(5) { grid-column: auto; }
   .split-band { grid-template-columns: minmax(0, 1fr); }
   .bestsellers, .about-teaser { padding: 40px 20px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
