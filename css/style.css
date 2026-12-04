@@ -424,6 +424,9 @@ textarea:focus, .field:focus { border-color: var(--plum); }
 .story-grid .ph { aspect-ratio: 4/3.4; border-radius: var(--radius); box-shadow: var(--shadow); }
 .story-grid h2 { font-size: 2.4rem; }
 .story-grid.story-solo { grid-template-columns: 1fr; max-width: 760px; text-align: center; }
+.story-grid.story-side { grid-template-columns: .85fr 1.15fr; align-items: start; gap: 56px; }
+.story-side .story-photo { position: sticky; top: 120px; }
+.story-side .story-photo .ph { aspect-ratio: 3/4; background-position: center 30%; }
 .story-sub { font-size: 1.15rem; color: var(--gold); margin: -6px 0 28px; }
 .story-text p { line-height: 1.85; margin: 0 0 1.1em; }
 .story-text .story-line { font-size: 1.35rem; color: var(--plum); margin: 1.6em 0; }
@@ -644,7 +647,8 @@ textarea:focus, .field:focus { border-color: var(--plum); }
   .product-layout, .product-layout.no-thumbs { grid-template-columns: 1fr; }
   .thumbs { flex-direction: row; order: 2; }
   .thumbs button { width: 70px; }
-  .story-grid, .contact-layout { grid-template-columns: 1fr; gap: 30px; }
+  .story-grid, .story-grid.story-side, .contact-layout { grid-template-columns: 1fr; gap: 30px; }
+  .story-side .story-photo { position: static; max-width: 420px; width: 100%; margin: 0 auto; }
   .reviews-grid { grid-template-columns: 1fr; }
 
   body { padding-bottom: 64px; }
