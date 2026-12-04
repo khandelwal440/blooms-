@@ -218,7 +218,7 @@ function renderFooter() {
         <a href="contact.html#custom">Custom Orders</a><a href="#" data-open-newsletter>Get ${"10%"} Off ♡</a>
       </div>
       <div class="socials">
-        <a href="https://www.instagram.com/.blooms_by_aditi/" target="_blank" rel="noopener" aria-label="Instagram">${ICON.instagram}</a>
+        <a href="https://www.instagram.com/_.blooms_by_aditi_/" target="_blank" rel="noopener" aria-label="Instagram">${ICON.instagram}</a>
         <a href="https://wa.me/918955439467" target="_blank" rel="noopener" aria-label="WhatsApp">${ICON.whatsapp}</a>
       </div>
     </div>
