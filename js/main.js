@@ -91,10 +91,9 @@ const PRODUCTS = [
   // Gift hampers
   { id: "birthday-explosion-box", name: "Birthday Explosion Box", price: 1999, col: "hampers", img: "p-explosion-box.jpg", best: true },
   { id: "chocolate-cake-hamper", name: "Chocolate Cake Hamper", price: 2499, col: "hampers", img: "p-cake-hamper.jpg", gallery: ["p-cake-hamper-2.jpg", "p-cake-hamper-3.jpg"] },
-  { id: "snack-hamper", name: "Celebration Snack Hamper", price: 1799, col: "hampers", img: "p-snack-hamper.jpg", gallery: ["p-snack-hamper-2.jpg"] },
+  { id: "snack-hamper", name: "Celebration Snack Hamper", price: 799, col: "hampers", img: "p-snack-hamper.jpg", gallery: ["p-snack-hamper-2.jpg"] },
   { id: "chocolate-bouquet", name: "Chocolate Bouquet", price: 1499, col: "hampers", img: "p-choco-bouquet.jpg", gallery: ["p-choco-bouquet-2.jpg"] },
-  { id: "photo-memory-board", name: "Photo Memory Board", price: 1999, col: "hampers", img: "p-photo-wall.jpg", gallery: ["p-photo-wall-2.jpg", "p-photo-wall-3.jpg"] },
-  { id: "evil-eye-favours", name: "Evil Eye Return Favours (Set of 10)", price: 999, col: "hampers", img: "p-evil-eye.jpg", gallery: ["p-evil-eye-2.jpg"] },
+  { id: "photo-memory-board", name: "Photo Memory Board", price: 899, col: "hampers", img: "p-photo-wall.jpg", gallery: ["p-photo-wall-2.jpg", "p-photo-wall-3.jpg"] },
   // Creative accessories & décor
   { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "chenille", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
   { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 65, col: "resin", img: "p-letter-keychain.webp", gallery: ["p-initial-keychain.jpg", "p-initial-keychain-2.jpg"],
