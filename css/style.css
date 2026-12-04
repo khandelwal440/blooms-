@@ -527,7 +527,7 @@ textarea:focus, .field:focus { border-color: var(--plum); }
 .nl-eyebrow { font-size: .66rem; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
 .nl-back .hl { color: var(--plum-soft); font-weight: 500; letter-spacing: .04em; }
 .nl-aside {
-  display: block; align-self: flex-end; margin: -6px 6px 6px 0; transform: rotate(-5deg);
+  display: block; align-self: center; margin: 0 0 10px; text-align: center;
   font-family: var(--script); font-size: 1.25rem; color: var(--gold);
 }
 .nl-sign { font-family: var(--script); font-size: 1.6rem; color: var(--plum-soft); margin-top: 6px; }
