@@ -74,9 +74,9 @@ const PRODUCTS = [
   // Chenille
   { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1150, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
   { id: "lavender-lily-bouquet", name: "Lavender Lily Bouquet", price: 800, col: "chenille", img: "p-lavender-lily.jpg", gallery: ["p-lavender-lily-2.jpg", "p-lavender-lily-3.jpg"], best: true },
-  { id: "single-lily-wrap", name: "Single Lily Wrap", price: 399, col: "chenille", img: "p-lily-wrap.jpg", gallery: ["p-lily-wrap-2.jpg"] },
-  { id: "pink-tulip-bouquet", name: "Pink Tulip & Lily Bouquet", price: 1199, col: "chenille", img: "p-tulip-bouquet.jpg" },
-  { id: "blue-birthday-bouquet", name: "Blue Birthday Bouquet", price: 999, col: "chenille", img: "p-blue-bouquet.jpg", gallery: ["p-blue-bouquet-2.jpg"] },
+  { id: "single-lily-wrap", name: "Single Lily Wrap", price: 300, col: "chenille", img: "p-lily-wrap.jpg", gallery: ["p-lily-wrap-2.jpg"] },
+  { id: "pink-tulip-bouquet", name: "Pink Tulip & Lily Bouquet", price: 600, col: "chenille", img: "p-tulip-bouquet.jpg" },
+  { id: "blue-birthday-bouquet", name: "Blue Birthday Bouquet", price: 600, col: "chenille", img: "p-blue-bouquet.jpg", gallery: ["p-blue-bouquet-2.jpg"] },
   // Candles
   { id: "jamun-shot-candle", name: "Jamun Shot Soy Candle", price: 549, col: "candles", img: "p-jamun-candle.jpg", gallery: ["p-jamun-candle-2.jpg", "p-jamun-candle-3.jpg"], best: true },
   { id: "caramel-latte-candle", name: "Caramel Latte Soy Candle", price: 549, col: "candles", img: "p-caramel-candle.jpg" },
