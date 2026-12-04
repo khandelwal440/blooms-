@@ -106,16 +106,9 @@ p { margin: 0 0 1em; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 0; }
 .logo { display: flex; align-items: center; gap: 14px; }
 .logo-mark {
-  width: 64px; height: 64px; border-radius: 50%;
-  border: 1.5px solid var(--gold-soft);
-  display: grid; place-items: center;
-  font-family: var(--serif); font-size: 1.7rem; color: var(--plum);
-  letter-spacing: -.12em; position: relative;
-  background: radial-gradient(circle, #fff 0, #fbeeea 70%);
-}
-.logo-mark::before {
-  content: ""; position: absolute; inset: 4px; border-radius: 50%;
-  border: 1px solid rgba(184,147,106,.35);
+  width: 64px; height: 64px; border-radius: 50%; flex-shrink: 0;
+  display: block; object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(184,147,106,.3), 0 3px 10px rgba(91,42,76,.12);
 }
 .logo-text { display: flex; flex-direction: column; line-height: 1; }
 .logo-text strong { font-family: var(--serif); font-weight: 500; font-size: 1.9rem; letter-spacing: .22em; color: var(--plum); }
@@ -326,7 +319,7 @@ p { margin: 0 0 1em; }
 .site-footer { background: var(--plum); color: #ecd9e3; position: relative; overflow: hidden; }
 .footer-grid { display: grid; grid-template-columns: 1fr 1.4fr 1fr auto; gap: 40px; padding: 40px 0; align-items: center; }
 .footer-grid > * + * { border-left: 1px solid rgba(255,255,255,.15); padding-left: 40px; }
-.site-footer .logo-mark { background: transparent; color: #f2dfe8; border-color: var(--gold-soft); width: 76px; height: 76px; }
+.site-footer .logo-mark { width: 84px; height: 84px; box-shadow: 0 0 0 2px var(--gold-soft); }
 .site-footer .logo-text strong { color: #f6e7ee; }
 .site-footer .logo-text em { color: #e2c7d6; }
 .footer-tag { font-size: .82rem; margin-top: 12px; }
@@ -497,10 +490,8 @@ textarea:focus, .field:focus { border-color: var(--plum); }
 .nl-front .script { color: #f3dbe7; font-size: 2.3rem; line-height: 1.1; }
 .nl-front small { letter-spacing: .3em; text-transform: uppercase; font-size: .68rem; color: var(--gold-soft); }
 .nl-seal {
-  width: 74px; height: 74px; border-radius: 50%; display: grid; place-items: center;
-  background: radial-gradient(circle at 35% 30%, #e9cfa9, var(--gold) 60%, #8d6c47);
-  color: var(--plum-dark); font-family: var(--serif); font-size: 1.6rem; letter-spacing: -.1em;
-  box-shadow: 0 4px 10px rgba(0,0,0,.3), inset 0 0 0 4px rgba(255,255,255,.2);
+  width: 96px; height: 96px; border-radius: 50%; display: block; object-fit: cover;
+  box-shadow: 0 0 0 3px var(--gold-soft), 0 4px 12px rgba(0,0,0,.3);
 }
 .nl-back {
   transform: rotateY(180deg); border-radius: 14px 0 0 14px; background: #fffaf7;
