@@ -12,7 +12,7 @@ const COLLECTIONS = [
     about: "Send us your varmala, wedding card and photos — we dry the flowers and set them in resin with your names and wedding date.",
     details: ["Your real varmala flowers, dried & preserved", "Wedding photos, names & date added", "Wooden or resin frame finish", "Handmade to order — each piece is one of a kind"] },
   { id: "chenille", name: "Chenille", tag: "Bunches of handmade happiness.", img: "p-pink-lily.jpg",
-    about: "Soft, fuzzy flowers and keepsakes twisted by hand from chenille wire — bouquets, keychains and more that never wilt.",
+    about: "Soft, fuzzy flowers and keepsakes twisted by hand from chenille wire — bouquets and stems that never wilt.",
     details: ["Hand-twisted chenille (pipe-cleaner) flowers", "Wrapped in premium florist paper & ribbon", "Colours can be customised", "Never fades or wilts"] },
   { id: "candles", name: "Scented Candles", tag: "Light up your little joys.", img: "col-candles.jpg",
     about: "Small-batch candles, hand poured and decorated one at a time, in fragrances made for cosy evenings and gifting.",
@@ -23,6 +23,9 @@ const COLLECTIONS = [
   { id: "jewellery", name: "Resin Jewellery", tag: "Adorn with artistry.", img: "p-daisy-pendant.jpg",
     about: "Real pressed flowers and resin turned into delicate pieces you can wear every day.",
     details: ["Real pressed flowers in resin", "Gold-tone & antique finishes", "Lightweight, everyday wear", "Keep away from water & perfume"] },
+  { id: "accessories", name: "Creative Accessories & Décor", tag: "Add a touch of art.", img: "p-chenille-keychain.jpg",
+    about: "Little handmade things that make everyday moments brighter — keychains, bookmarks, hair bands and more.",
+    details: ["Handmade in chenille or resin", "Initials & names available", "Lightweight & sturdy", "Perfect as return favours"] },
 ];
 
 // `img` is the main photo, `gallery` lists extra photos (all in /images).
@@ -63,13 +66,13 @@ const PRODUCTS = [
   { id: "chocolate-bouquet", name: "Chocolate Bouquet", price: 1499, col: "hampers", img: "p-choco-bouquet.jpg", gallery: ["p-choco-bouquet-2.jpg"] },
   { id: "photo-memory-board", name: "Photo Memory Board", price: 1999, col: "hampers", img: "p-photo-wall.jpg", gallery: ["p-photo-wall-2.jpg", "p-photo-wall-3.jpg"] },
   { id: "evil-eye-favours", name: "Evil Eye Return Favours (Set of 10)", price: 999, col: "hampers", img: "p-evil-eye.jpg", gallery: ["p-evil-eye-2.jpg"] },
-  // Keychains, bookmarks & hair bands (chenille / resin)
-  { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "chenille", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
-  { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 249, col: "resin", img: "p-initial-keychain.jpg", gallery: ["p-initial-keychain-2.jpg"] },
-  { id: "personalised-name-keychain", name: "Personalised Name Keychain", price: 299, col: "resin", img: "p-name-keychain.jpg" },
-  { id: "resin-bookmark", name: "Resin Flower Bookmark", price: 299, col: "resin", img: "p-bookmark.jpg", gallery: ["p-bookmark-2.jpg"] },
-  { id: "lily-keychain", name: "Red Lily Keychain", price: 249, col: "chenille", img: "p-lily-keychain.jpg" },
-  { id: "bunny-ear-headband", name: "Bunny Ear Headband", price: 299, col: "chenille", img: "p-bunny-band.jpg", gallery: ["p-bunny-band-2.jpg"] },
+  // Creative accessories & décor
+  { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "accessories", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
+  { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 249, col: "accessories", img: "p-initial-keychain.jpg", gallery: ["p-initial-keychain-2.jpg"] },
+  { id: "personalised-name-keychain", name: "Personalised Name Keychain", price: 299, col: "accessories", img: "p-name-keychain.jpg" },
+  { id: "resin-bookmark", name: "Resin Flower Bookmark", price: 299, col: "accessories", img: "p-bookmark.jpg", gallery: ["p-bookmark-2.jpg"] },
+  { id: "lily-keychain", name: "Red Lily Keychain", price: 249, col: "accessories", img: "p-lily-keychain.jpg" },
+  { id: "bunny-ear-headband", name: "Bunny Ear Headband", price: 299, col: "accessories", img: "p-bunny-band.jpg", gallery: ["p-bunny-band-2.jpg"] },
   // Resin jewellery
   { id: "pressed-daisy-pendant", name: "Pressed Daisy Pendant", price: 799, col: "jewellery", img: "p-daisy-pendant.jpg" },
   { id: "resin-heart-studs", name: "Resin Heart Studs", price: 349, col: "jewellery", img: "p-heart-studs.jpg" },
@@ -352,7 +355,6 @@ function renderNewsletterPopup() {
           <div class="nl-error" id="nlError" aria-live="polite"></div>
           <button class="btn btn-primary" type="submit">Subscribe ♡</button>
           <div class="nl-ps">
-            <span class="script">P.S.</span>
             <span>Get <strong>${NEWSLETTER.discount} off</strong> your first order after signing up — our little thank-you.</span>
           </div>
           <button type="button" class="nl-later" id="nlLater">Maybe later</button>

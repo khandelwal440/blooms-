@@ -526,8 +526,7 @@ textarea:focus, .field:focus { border-color: var(--plum); }
 }
 .nl-form input:focus { border-bottom-color: var(--plum); }
 .nl-form .btn { width: 100%; justify-content: center; margin-top: 6px; }
-.nl-ps { display: flex; gap: 12px; align-items: flex-start; margin-top: 24px; font-size: .85rem; line-height: 1.5; }
-.nl-ps .script { font-size: 2.2rem; line-height: .9; color: var(--plum); flex-shrink: 0; }
+.nl-ps { margin-top: 20px; font-size: .85rem; line-height: 1.5; text-align: center; }
 .nl-error { color: #b0304a; font-size: .78rem; min-height: 1.1em; margin: -8px 0 6px; }
 .nl-thanks { text-align: center; animation: fade .6s; }
 .nl-thanks h4 { font-family: var(--script); font-weight: 400; font-size: 2.6rem; color: var(--plum); margin: 0; }
@@ -564,7 +563,6 @@ textarea:focus, .field:focus { border-color: var(--plum); }
   .nl-form > p { margin-bottom: 8px; }
   .nl-form input { padding: 7px 2px; margin-bottom: 8px; font-size: .9rem; }
   .nl-ps { margin-top: 10px; font-size: .75rem; }
-  .nl-ps .script { font-size: 1.7rem; }
   .nl-later { margin-top: 6px; }
 }
 
