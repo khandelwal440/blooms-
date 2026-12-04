@@ -30,6 +30,8 @@ const PRODUCTS = [
   // Resin
   { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 3499, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
   { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 2499, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
+  { id: "anniversary-photo-frame", name: "Anniversary Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
+    desc: "A resin photo frame for anniversaries, with three of your photos, a gold-flake border, little butterflies and your wedding date." },
   { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
   { id: "resin-pooja-thali", name: "Resin Pooja Thali", price: 1499, col: "resin", img: "p-pooja-thali.jpg", gallery: ["p-pooja-thali-2.jpg"] },
   { id: "ganesha-resin-platter", name: "Ganesha Resin Platter", price: 1799, col: "resin", img: "p-ganesh-platter.jpg" },
