@@ -133,7 +133,6 @@ function renderHeader() {
   if (!el) return;
   el.outerHTML = `
   <div class="announce">
-    <span class="spark">✦</span>Free Shipping on Orders Above ₹999
     <span class="spark">✦</span>Crafting Memories That Bloom Forever.<span class="spark">✦</span>
   </div>
   <header class="site-header">
