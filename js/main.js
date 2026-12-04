@@ -11,7 +11,7 @@ const COLLECTIONS = [
   { id: "varmala", name: "Varmala Preservation", tag: "Your wedding flowers, kept forever.", img: "col-varmala.webp",
     about: "Send us your varmala, wedding card and photos — we dry the flowers and set them in resin with your names and wedding date.",
     details: ["Your real varmala flowers, dried & preserved", "Wedding photos, names & date added", "Wooden or resin frame finish", "Handmade to order — each piece is one of a kind"] },
-  { id: "chenille", name: "Chenille", tag: "Bunches of handmade happiness.", img: "p-pink-lily.jpg",
+  { id: "chenille", name: "Chenille", tag: "Bunches of handmade happiness.", img: "col-chenille.webp",
     about: "Soft, fuzzy flowers and keepsakes twisted by hand from chenille wire — bouquets and stems that never wilt.",
     details: ["Hand-twisted chenille (pipe-cleaner) flowers", "Wrapped in premium florist paper & ribbon", "Colours can be customised", "Never fades or wilts"] },
   { id: "candles", name: "Scented Candles", tag: "Light up your little joys.", img: "col-candles.jpg",
