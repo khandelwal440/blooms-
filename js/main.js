@@ -46,6 +46,10 @@ const PRODUCTS = [
     options: STANDS },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"], options: STANDS },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
+  { id: "petal-pearl-photo-plaque", name: "Petal & Pearl Wedding Photo Plaque", price: 2000, col: "varmala", img: "p-petal-pearl-plaque.webp",
+    desc: "Your varmala or wedding flower petals, preserved in resin around your favourite couple photo, finished with pearls and gold flakes and personalised with your names and wedding date.",
+    details: ["Preserved varmala / wedding flower petals", "Your couple photograph set in resin", "Personalised names and wedding date", "Pearl and gold flake detailing", "Colours customised to your choice", "A forever keepsake of your big day"],
+    options: STANDS },
   // Chenille
   { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1299, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
   { id: "lavender-lily-bouquet", name: "Lavender Lily Bouquet", price: 1499, col: "chenille", img: "p-lavender-lily.jpg", gallery: ["p-lavender-lily-2.jpg", "p-lavender-lily-3.jpg"], best: true },
