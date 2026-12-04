@@ -5,7 +5,7 @@
 /* ---------- Data ---------- */
 // Each collection's `about` and `details` are shown on its product pages.
 const COLLECTIONS = [
-  { id: "resin", name: "Resin Art", tag: "Preserve moments in art.", img: "p-baby-keepsake.jpg",
+  { id: "resin", name: "Resin Art", tag: "Preserve moments in art.", img: "p-anniversary-frame.webp",
     about: "Photos, names, dates and dried flowers sealed forever in crystal-clear resin and finished by hand.",
     details: ["Hand-poured premium epoxy resin", "Your photos, names & dates added", "Real dried flowers, gold flakes & pearls", "Handmade to order — each piece is one of a kind"] },
   { id: "varmala", name: "Varmala Preservation", tag: "Your wedding flowers, kept forever.", img: "p-couple-frame.jpg",
@@ -41,7 +41,6 @@ const PRODUCTS = [
     desc: "Turn your most precious love story into a timeless keepsake! This beautifully handcrafted 12-inch personalised resin anniversary photo frame is designed to celebrate love, togetherness and unforgettable memories. Featuring three of your favourite photographs, a personalised anniversary message and date, it is finished with luxurious gold foil detailing, delicate butterfly accents and a stunning textured border. Whether it's a silver anniversary, a wedding milestone or a surprise gift for your loved ones, this frame makes every celebration extra special.",
     details: ["Size: 12 inches", "Premium handmade resin finish", "Customised with your favourite photographs", "Personalised names, dates and messages", "Elegant gold foil detailing", "Beautiful butterfly embellishments", "A unique keepsake for anniversaries and special occasions"],
     options: STANDS },
-  { id: "baby-birth-keepsake", name: "Baby Birth Details Keepsake", price: 2999, col: "resin", img: "p-baby-keepsake.jpg" },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"], options: STANDS },
   { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
   // Chenille
