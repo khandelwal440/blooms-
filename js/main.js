@@ -81,7 +81,9 @@ const PRODUCTS = [
   { id: "evil-eye-favours", name: "Evil Eye Return Favours (Set of 10)", price: 999, col: "hampers", img: "p-evil-eye.jpg", gallery: ["p-evil-eye-2.jpg"] },
   // Creative accessories & décor
   { id: "chenille-flower-keychain", name: "Chenille Flower Keychain", price: 199, col: "accessories", img: "p-chenille-keychain.jpg", gallery: ["p-chenille-keychain-2.jpg", "p-chenille-keychain-3.jpg", "p-chenille-keychain-4.jpg", "p-chenille-keychain-5.jpg", "p-chenille-keychain-6.jpg"], best: true },
-  { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 249, col: "accessories", img: "p-initial-keychain.jpg", gallery: ["p-initial-keychain-2.jpg"] },
+  { id: "resin-initial-keychain", name: "Resin Initial Keychain", price: 65, col: "accessories", img: "p-letter-keychain.webp", gallery: ["p-initial-keychain.jpg", "p-initial-keychain-2.jpg"],
+    desc: "Your initial in clear resin, filled with dried flower petals and gold flakes, on a gold keyring. Write the letter you want in the message box below.",
+    details: ["Any letter A–Z in clear resin", "Real dried petals and gold flakes inside", "Gold keyring and chain", "Colours customised to your choice", "Lovely as return gifts and favours"] },
   { id: "personalised-name-keychain", name: "Personalised Name Keychain", price: 299, col: "accessories", img: "p-name-keychain.jpg" },
   { id: "resin-bookmark", name: "Resin Flower Bookmark", price: 299, col: "accessories", img: "p-bookmark.jpg", gallery: ["p-bookmark-2.jpg"] },
   { id: "lily-keychain", name: "Red Lily Keychain", price: 249, col: "accessories", img: "p-lily-keychain.jpg" },
