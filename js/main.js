@@ -5,7 +5,7 @@
 /* ---------- Data ---------- */
 // Each collection's `about` and `details` are shown on its product pages.
 const COLLECTIONS = [
-  { id: "resin", name: "Resin Art", tag: "Preserve moments in art.", img: "p-anniversary-frame.webp",
+  { id: "resin", name: "Resin Art", tag: "Preserve moments in art.", img: "col-resin-art.webp",
     about: "Photos, names, dates and dried flowers sealed forever in crystal-clear resin and finished by hand.",
     details: ["Hand-poured premium epoxy resin", "Your photos, names & dates added", "Real dried flowers, gold flakes & pearls", "Handmade to order — each piece is one of a kind"] },
   { id: "varmala", name: "Varmala Preservation", tag: "Your wedding flowers, kept forever.", img: "p-couple-frame.jpg",
