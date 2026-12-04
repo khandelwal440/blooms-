@@ -296,9 +296,9 @@ p { margin: 0 0 1em; }
 
 /* ---------- Feature banners (raw materials / story) ---------- */
 .banners { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.banner { border-radius: var(--radius); overflow: hidden; display: grid; grid-template-columns: 1fr 1.2fr; min-height: 190px; border: 1px solid rgba(216,192,161,.6); }
+.banner { border-radius: var(--radius); overflow: hidden; display: grid; grid-template-columns: 1fr; min-height: 190px; border: 1px solid rgba(216,192,161,.6); }
 .banner .ph { min-height: 190px; }
-.banner .copy { padding: 28px; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, #fcefe9, #f8e6e2); }
+.banner .copy { padding: 32px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(90deg, #fcefe9, #f8e6e2); }
 .banner h3 { font-family: var(--sans); font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: var(--plum); }
 .banner.story .copy { background: linear-gradient(90deg, #ecd3dc, #e4c3d1); }
 .banner.story h3 { font-family: var(--script); text-transform: none; letter-spacing: 0; font-size: 2.6rem; font-weight: 400; }
