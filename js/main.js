@@ -32,7 +32,7 @@ const COLLECTIONS = [
 const PRODUCTS = [
   // Resin
   { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 7500, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
-  { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 2499, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
+  { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 4000, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
   { id: "anniversary-photo-frame", name: "12-Inch Customised Anniversary Resin Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
     desc: "Turn your most precious love story into a timeless keepsake! This beautifully handcrafted 12-inch personalised resin anniversary photo frame is designed to celebrate love, togetherness and unforgettable memories. Featuring three of your favourite photographs, a personalised anniversary message and date, it is finished with luxurious gold foil detailing, delicate butterfly accents and a stunning textured border. Whether it's a silver anniversary, a wedding milestone or a surprise gift for your loved ones, this frame makes every celebration extra special.",
     details: ["Size: 12 inches", "Premium handmade resin finish", "Customised with your favourite photographs", "Personalised names, dates and messages", "Elegant gold foil detailing", "Beautiful butterfly embellishments", "A unique keepsake for anniversaries and special occasions"],
@@ -44,7 +44,7 @@ const PRODUCTS = [
   { id: "resin-pooja-thali", name: "Resin Pooja Thali", price: 1499, col: "resin", img: "p-pooja-thali.jpg", gallery: ["p-pooja-thali-2.jpg"] },
   { id: "ganesha-resin-platter", name: "Ganesha Resin Platter", price: 1799, col: "resin", img: "p-ganesh-platter.jpg" },
   { id: "resin-photo-collage-frame", name: "Resin Photo Collage Frame", price: 2299, col: "resin", img: "p-collage-frame.jpg", gallery: ["p-collage-frame-2.jpg"] },
-  { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 3299, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
+  { id: "couple-memory-frame", name: "Varmala Couple Memory Frame", price: 6500, col: "varmala", img: "p-couple-frame.jpg", gallery: ["p-couple-frame-2.jpg"] },
   // Chenille
   { id: "pink-lily-bouquet", name: "Pink Lily Bouquet", price: 1299, col: "chenille", img: "p-pink-lily.jpg", gallery: ["p-pink-lily-2.jpg", "p-pink-lily-3.jpg", "p-pink-lily-4.jpg"], best: true },
   { id: "lavender-lily-bouquet", name: "Lavender Lily Bouquet", price: 1499, col: "chenille", img: "p-lavender-lily.jpg", gallery: ["p-lavender-lily-2.jpg", "p-lavender-lily-3.jpg"], best: true },
