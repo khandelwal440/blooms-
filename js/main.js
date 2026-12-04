@@ -31,7 +31,7 @@ const COLLECTIONS = [
 // `img` is the main photo, `gallery` lists extra photos (all in /images).
 const PRODUCTS = [
   // Resin
-  { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 3499, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
+  { id: "wedding-invite-frame", name: "Wedding Invitation Preservation Frame", price: 7500, col: "varmala", img: "p-wedding-invite.jpg", gallery: ["p-wedding-invite-2.jpg", "p-wedding-invite-3.jpg"], best: true },
   { id: "resin-photo-plaque", name: "Varmala & Wedding Photo Plaque", price: 2499, col: "varmala", img: "p-resin-plaque.jpg", gallery: ["p-resin-plaque-2.jpg", "p-resin-plaque-3.jpg"], best: true },
   { id: "anniversary-photo-frame", name: "12-Inch Customised Anniversary Resin Photo Frame", price: 2000, col: "resin", img: "p-anniversary-frame.webp",
     desc: "Turn your most precious love story into a timeless keepsake! This beautifully handcrafted 12-inch personalised resin anniversary photo frame is designed to celebrate love, togetherness and unforgettable memories. Featuring three of your favourite photographs, a personalised anniversary message and date, it is finished with luxurious gold foil detailing, delicate butterfly accents and a stunning textured border. Whether it's a silver anniversary, a wedding milestone or a surprise gift for your loved ones, this frame makes every celebration extra special.",
